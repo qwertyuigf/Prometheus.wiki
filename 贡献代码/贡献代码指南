@@ -1,0 +1,28 @@
+## 贡献代码指南
+
+### 如何上传代码
+
+
+
+### 如何添加子模块
+
+首先在Github创建仓库，如Prometheus_submodule_xxx
+
+其次，在Prometheus项目中创建子模块文件夹（文件夹名字可不同于仓库名），如在Modules中创建submodule_aaa文件夹。
+
+cd Prometheus/Modules/submodule_aaa
+git clone https://github.com/xxx/Prometheus_submodule_xxx
+
+并在Prometheus根目录下修改.gitmodules增加子模块
+
+
+如果需要对子模块的代码进行更新，则需要cd到子模块目录下，执行
+git add 
+git commit
+git push等操作
+
+但此时Prometheus中的子模块仍指向之前的游离分支，所以还需要更新子模块，并在Promehteus中个push该更改。
+
+
+
+参考链接 https://blog.csdn.net/xqj2333/article/details/107826608
